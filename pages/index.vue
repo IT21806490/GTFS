@@ -506,8 +506,8 @@
           <div>
             <h4 class="text-white font-bold mb-4">More Tools</h4>
             <ul class="space-y-2 text-sm">
-              <li><NuxtLink to="/gtfs5" class="text-gray-400 hover:text-white transition-colors">Zones & Fares</NuxtLink></li>
-              <li><NuxtLink to="/gtfs6" class="text-gray-400 hover:text-white transition-colors">Speed Fixer</NuxtLink></li>
+              <li><NuxtLink to="/fares" class="text-gray-400 hover:text-white transition-colors">Zones & Fares</NuxtLink></li>
+              <li><NuxtLink to="/clean" class="text-gray-400 hover:text-white transition-colors">Speed Fixer</NuxtLink></li>
             </ul>
           </div>
           
@@ -544,4 +544,5 @@ useHead({
 html {
   scroll-behavior: smooth;
 }
+
 </style>
